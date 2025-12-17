@@ -4,6 +4,7 @@
 3. Few blogs and videos - included in the resource file
 <h2> Topics covered </h2>
 <ul>
+<ul>
   <li>Linear regression</li>
   <li>logistic Regression</li>
   <li>Naive Bayes</li>
@@ -15,5 +16,5 @@
   <li>DBSCAN</li>
   <li>LDA</li>
   <li>PCA</li>
-  
+  </ul>
 </ul>
